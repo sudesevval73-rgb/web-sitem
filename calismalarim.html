@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çalışmalarım | Teknoloji Blogu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f5fa;
+            color: #26364a;
+        }
+
+        header {
+            background-color: #102b4e;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #1c4775;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #8fd3ff;
+        }
+
+        .calisma-alani {
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .calisma-alani h2 {
+            color: #145b99;
+            font-size: 30px;
+        }
+
+        .aciklama {
+            font-size: 17px;
+            margin-bottom: 35px;
+        }
+
+        .calisma-kartlar {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .calisma-kart {
+            background-color: white;
+            border-radius: 15px;
+            padding: 18px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+            transition: 0.3s;
+        }
+
+        .calisma-kart:hover {
+            transform: translateY(-5px);
+        }
+
+        .calisma-kart img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .calisma-kart h3 {
+            color: #1769aa;
+            font-size: 23px;
+        }
+
+        .calisma-kart p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background-color: #102b4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 650px) {
+            .calisma-kartlar {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ÇALIŞMALARIM</h1>
+    </header>
+
+    
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="makaleler.html">Makaleler</a>
+    <a href="calismalarim.html">Çalışmalarım</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="hakkimda.html">Hakkımda</a>
+    <a href="iletisim.html">İletişim</a>
+</nav>
+
+    <section class="calisma-alani">
+
+        <h2>Çalışmalarım ve Projelerim</h2>
+
+        <p class="aciklama">
+            Teknoloji, yazılım ve robotik alanında yaptığım
+            çalışmaları bu bölümde sergiliyorum.
+        </p>
+
+        <div class="calisma-kartlar">
+
+            <div class="calisma-kart">
+                <img src="img/webtasarimi.jpg" alt="Web Tasarımı">
+                <h3>Web Tasarımı</h3>
+                <p>HTML ve CSS kullanarak web sayfaları tasarlama çalışmalarım.</p>
+            </div>
+
+            <div class="calisma-kart">
+                <img src="img/robotikkodlama.jpg" alt="Robotik Kodlama">
+                <h3>Robotik Kodlama</h3>
+                <p>Robotların çalışma mantığı ve robotik kodlama üzerine çalışmalarım.</p>
+            </div>
+
+            <div class="calisma-kart">
+                <img src="img/yapayzeka.jpg" alt="Yapay Zekâ">
+                <h3>Yapay Zekâ</h3>
+                <p>Yapay zekâ teknolojileri ve kullanım alanları hakkında araştırmalarım.</p>
+            </div>
+
+            <div class="calisma-kart">
+                <img src="img/programlama.jpg" alt="Programlama">
+                <h3>Programlama</h3>
+                <p>JavaScript ve programlama uygulamaları üzerine çalışmalarım.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 | Teknoloji ve Robotik Blogum</p>
+    </footer>
+
+</body>
+</html>

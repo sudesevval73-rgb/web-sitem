@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2fa;
+    color: #17294c;
+}
+
+header {
+    background: #101b35;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #72a9ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 20px 25px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #586985;
+    font-size: 17px;
+}
+
+.slider {
+    width: 85%;
+    max-width: 1000px;
+    height: 380px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: kaydir 12s infinite;
+}
+
+.slides img {
+    width: 33.3333%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes kaydir {
+    0%, 28% {
+        transform: translateX(0);
+    }
+    33%, 61% {
+        transform: translateX(-33.3333%);
+    }
+    66%, 94% {
+        transform: translateX(-66.6666%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.tanitim {
+    text-align: center;
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+.tanitim h2,
+.bloglar h2 {
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.tanitim p {
+    line-height: 1.8;
+    color: #586985;
+}
+
+.bloglar {
+    padding: 35px 7%;
+    text-align: center;
+}
+
+.blog-kartlari {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.kart {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #17294c15;
+    transition: 0.3s;
+}
+
+.kart:hover {
+    transform: translateY(-5px);
+}
+
+.kart h3 {
+    margin-bottom: 12px;
+    color: #315d9c;
+}
+
+.kart p {
+    color: #586985;
+    line-height: 1.6;
+}
+
+footer {
+    background: #101b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .blog-kartlari {
+        grid-template-columns: 1fr;
+    }
+
+    .slider {
+        height: 230px;
+        width: 92%;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+}

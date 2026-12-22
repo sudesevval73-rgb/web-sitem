@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH VISION | Makale Detay</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">TECH VISION</div>
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="makaleler.html">Makaleler</a>
+        <a href="calismalarim.html">Çalışmalarım</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="hakkimda.html">Hakkımda</a>
+        <a href="iletisim.html">İletişim</a>
+    </nav>
+</header>
+
+<main>
+    <section class="tanitim">
+        <h1 id="baslik">Makale</h1>
+        <p id="aciklama"></p>
+
+        <h2 id="altbaslik"></h2>
+        <p id="detay"></p>
+
+        <a href="makaleler.html">← Makalelere Dön</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 TECH VISION | Teknolojiyi Keşfet</p>
+</footer>
+
+<script>
+const konular = {
+    yapayzeka: {
+        baslik: "Yapay Zekâ",
+        aciklama: "Yapay zekâ, bilgisayarların öğrenme ve problem çözme gibi görevleri gerçekleştirmesini sağlayan bir teknolojidir.",
+        altbaslik: "Yapay Zekânın Kullanım Alanları",
+        detay: "Yapay zekâ; telefonlarda, hastanelerde, eğitimde ve günlük hayatta birçok alanda kullanılmaktadır."
+    },
+
+    robotlar: {
+        baslik: "Robotlar",
+        aciklama: "Robotlar, belirli görevleri yerine getirmek için tasarlanan makinelerdir.",
+        altbaslik: "Robotların Kullanım Alanları",
+        detay: "Robotlar fabrikalarda üretim yapmak, hastanelerde yardımcı olmak ve uzay araştırmalarında görev almak için kullanılmaktadır."
+    },
+
+    guvenlik: {
+        baslik: "İnternet Güvenliği",
+        aciklama: "İnternet güvenliği, kişisel bilgilerimizi ve cihazlarımızı korumamızı sağlar.",
+        altbaslik: "İnternette Güvenli Kalmak",
+        detay: "Güçlü şifreler kullanmalı, kişisel bilgilerimizi korumalı ve tanımadığımız bağlantılara tıklamamalıyız."
+    },
+
+    bilgisayar: {
+        baslik: "Bilgisayar",
+        aciklama: "Bilgisayarlar bilgileri işlemek, saklamak ve birçok işlemi gerçekleştirmek için kullanılan elektronik cihazlardır.",
+        altbaslik: "Bilgisayarın Temel Parçaları",
+        detay: "İşlemci, RAM, anakart ve depolama birimi bilgisayarın önemli parçalarıdır."
+    },
+
+    teknoloji: {
+        baslik: "Teknoloji",
+        aciklama: "Teknoloji, insanların hayatını kolaylaştıran araçların ve sistemlerin geliştirilmesidir.",
+        altbaslik: "Geleceğin Teknolojileri",
+        detay: "Akıllı cihazlar, sanal gerçeklik ve gelişmiş robotlar geleceğin önemli teknolojileri arasında yer almaktadır."
+    },
+
+    kodlama: {
+        baslik: "Kodlama",
+        aciklama: "Kodlama, bilgisayarlara belirli görevleri yaptırmak için yazılan komutlardan oluşur.",
+        altbaslik: "HTML ve CSS",
+        detay: "HTML web sayfasının yapısını oluşturur. CSS ise renkleri, yazıları ve sayfanın görünümünü düzenler."
+    }
+};
+
+const secilenKonu = new URLSearchParams(window.location.search).get("konu");
+
+const makale = konular[secilenKonu] || konular.yapayzeka;
+
+document.getElementById("baslik").textContent = makale.baslik;
+document.getElementById("aciklama").textContent = makale.aciklama;
+document.getElementById("altbaslik").textContent = makale.altbaslik;
+document.getElementById("detay").textContent = makale.detay;
+</script>
+
+</body>
+</html>
